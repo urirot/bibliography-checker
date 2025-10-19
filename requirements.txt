@@ -1,0 +1,22 @@
+# Core dependencies
+python-dotenv>=1.0.0
+pandas>=2.0.0
+
+# LangChain ecosystem
+langchain>=0.3.27
+langchain-core>=0.3.79
+langchain-openai>=0.3.35
+langchain-community>=0.3.31
+langgraph>=0.2.0
+
+# Document processing
+pypdf>=4.0.0
+python-docx>=1.1.0
+unstructured>=0.11.0
+
+# Search and web tools
+duckduckgo-search>=6.0.0
+requests>=2.25.0
+
+# Optional: For better PDF processing
+# pymupdf>=1.23.0  # Uncomment if you need better PDF support

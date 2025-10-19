@@ -1,0 +1,12 @@
+# Copy this file to .env and fill in your actual API keys
+# OpenAI API Configuration
+OPENAI_API_KEY=your_openai_api_key_here
+
+# Google Search API Configuration (for better citation verification)
+# Get your free API key from: https://serpapi.com/
+SERPAPI_KEY=your_serpapi_key_here
+
+# Optional: LangSmith tracing (for debugging)
+# LANGCHAIN_TRACING_V2=true
+# LANGCHAIN_API_KEY=your_langsmith_api_key_here
+# LANGCHAIN_PROJECT=bibliography-checker
